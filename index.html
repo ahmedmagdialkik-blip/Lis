@@ -3,18 +3,63 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Leadership International School MUN — The Living Atlas</title>
+    <title>LIS MUN | Secretaries-General Mallak Abbas &amp; Sollaf Mustafa</title>
     <meta
       name="description"
-      content="An assembly of voices, nations, and ideas shaping the future through diplomacy. Explore Leadership International School MUN through The Living Atlas."
+      content="Official website of LIS MUN (Leadership International School Model United Nations). Meet Secretaries-General Mallak Abbas and Sollaf Mustafa and register for the conference."
     />
-    <meta property="og:title" content="Leadership International School MUN — The Living Atlas" />
+    <meta name="author" content="LIS MUN Secretariat" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:site_name" content="LIS MUN" />
+    <meta property="og:title" content="LIS MUN | Secretaries-General Mallak Abbas &amp; Sollaf Mustafa" />
     <meta
       property="og:description"
-      content="An assembly of voices, nations, and ideas shaping the future through diplomacy. Explore Leadership International School MUN through The Living Atlas."
+      content="Official website of LIS MUN. Meet Secretaries-General Mallak Abbas and Sollaf Mustafa and register for the conference."
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LIS MUN | Secretaries-General Mallak Abbas &amp; Sollaf Mustafa" />
+    <meta
+      name="twitter:description"
+      content="Official website of LIS MUN. Meet Secretaries-General Mallak Abbas and Sollaf Mustafa and register for the conference."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "#lis-mun",
+            "name": "LIS MUN",
+            "alternateName": [
+              "LISMUN",
+              "LIS Model United Nations",
+              "Leadership International School MUN"
+            ],
+            "description": "LIS MUN is the Model United Nations conference of Leadership International School, led by Secretaries-General Mallak Abbas and Sollaf Mustafa.",
+            "parentOrganization": {
+              "@type": "EducationalOrganization",
+              "name": "Leadership International School"
+            },
+            "employee": [{ "@id": "#mallak-abbas" }, { "@id": "#sollaf-mustafa" }]
+          },
+          {
+            "@type": "Person",
+            "@id": "#mallak-abbas",
+            "name": "Mallak Abbas",
+            "jobTitle": "Secretary-General",
+            "worksFor": { "@id": "#lis-mun" }
+          },
+          {
+            "@type": "Person",
+            "@id": "#sollaf-mustafa",
+            "name": "Sollaf Mustafa",
+            "jobTitle": "Secretary-General",
+            "worksFor": { "@id": "#lis-mun" }
+          }
+        ]
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -23,6 +68,12 @@
     />
   </head>
   <body class="bg-[#030914] text-[#E8E1D2] antialiased selection:bg-[#B89A62]/30 selection:text-[#E8E1D2]">
+    <noscript>
+      <h1>LIS MUN — Leadership International School Model United Nations</h1>
+      <p>
+        LIS MUN is led by Secretaries-General Mallak Abbas and Sollaf Mustafa.
+      </p>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
