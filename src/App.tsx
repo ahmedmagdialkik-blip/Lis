@@ -11,6 +11,7 @@ import { NumbersSection } from './components/NumbersSection';
 import { RegistrationSection } from './components/RegistrationSection';
 import { ScrollAtlasBackdrop } from './components/ScrollAtlasBackdrop';
 import { SecretariatSection } from './components/SecretariatSection';
+import { SgCredit } from './components/SgCredit';
 import type { AtlasSectionId } from './types/atlas';
 import {
   ensureGsapRegistered,
@@ -128,6 +129,8 @@ export default function App() {
           onNavigate={navigateToSection}
           onOpenRegistration={() => setRegistrationModalOpen(true)}
         />
+
+        <SgCredit />
 
         <AboutSection />
 
